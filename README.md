@@ -1,33 +1,31 @@
-# Hi, I'm Vineeth Adapa
+# Hi, I'm Vineeth 👋
 
-Embedded Software Engineer with experience in firmware development, hardware-software integration, and embedded system validation.
+I'm an Embedded Software Engineer interested in building and understanding systems close to the hardware.
 
-I work with low-level firmware, device drivers, communication protocols, automation scripts, and debugging tools for embedded and FPGA-based systems.
+I mainly work with **C/C++, Embedded Linux, RTOS, device drivers, and firmware debugging**.
 
-## About Me
+## What I work with
 
-* Embedded C/C++ and Python developer
-* Experience with microcontrollers, FPGA-based SoCs, and Linux-based environments
-* Worked with SPI, I2C, UART, CAN, GPIO, ADC, timers, and interrupt-driven systems
-* Interested in embedded systems, firmware validation, automation, and edge AI
+- C, C++, Python
+- Embedded Linux and RTOS
+- Device drivers and BSP development
+- SPI, I2C, UART, CAN, GPIO
+- GDB, JTAG, oscilloscopes, logic analyzers
+- Git, CMake, Jenkins, Python automation
 
-## Skills
+## What I'm currently working on
 
-**Languages:** Embedded C, C++, Python, ARM Assembly, TCL
-**Embedded:** Bare-metal firmware, FreeRTOS, BSP development, device drivers
-**Protocols:** SPI, I2C, UART, CAN, GPIO, ADC, AXI-Lite, AHB
-**Tools:** Git, Jenkins, Xilinx Vivado, Intel Quartus Prime, JTAG, oscilloscopes, logic analyzers
-**Other:** Python test automation, log parsing, regression testing, sensor data processing
+I'm currently spending more time on:
 
-## Current Focus
+- Embedded Linux internals
+- Bootloaders, kernel, device tree, and drivers
+- Firmware validation and debugging
+- CAN and embedded communication
+- Edge AI for embedded systems
 
-* Building reliable embedded firmware
-* Automating firmware validation workflows
-* Improving debugging and root-cause analysis skills
-* Exploring edge-AI applications for embedded systems
+I enjoy understanding how everything works together — from **power-on and hardware initialization to drivers and the application layer**.
 
 ## Contact
 
-Email: [vineethswork@gmail.com](mailto:vineethswork@gmail.com)
-Location: San Francisco, CA
-
+📧 vineethswork@gmail.com  
+📍 San Francisco, CA
